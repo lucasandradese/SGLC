@@ -225,6 +225,6 @@ Consulte o arquivo [`LICENSE`](LICENSE) para obter informações completas sobre
 
 **Lucas Andrade e Silva**
 
-Analista de Suprimentos e idealizador do projeto SGLC.
+Desenvolvedor fullstack e idealizador do projeto SGLC.
 
 
