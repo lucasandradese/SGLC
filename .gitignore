@@ -1,0 +1,11 @@
+# Java
+*.class
+# Maven
+**/target/
+# Eclipse
+.metadata/ .settings/
+# Diretórios de compilação
+**/bin/
+# IDE
+.idea/
+*.iml
